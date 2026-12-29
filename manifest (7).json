@@ -1,0 +1,28 @@
+{
+  "background_color": "#ffffff",
+  "description": "A cozy, mobile-friendly brain-dump board where messy typed or spoken thoughts float across your desk, then glide into a calming pastel checklist with reminders and a Desk Sweep archive.",
+  "dir": "ltr",
+  "display": "standalone",
+  "name": "cozysort",
+  "orientation": "any",
+  "scope": "/",
+  "short_name": "cozysort",
+  "start_url": "/",
+  "theme_color": "#F6F5F0",
+  "icons": [
+    {
+      "src": "https://cozysort.ai.studio/favicon.ico",
+      "type": "image/x-icon",
+      "sizes": "512x512",
+      "isSquare": true,
+      "isPng": false,
+      "isWebp": false,
+      "isJpg": false,
+      "width": 512,
+      "is512x512": true,
+      "is256x256": false,
+      "is192x192": false
+    }
+  ],
+  "id": "com.cozysort.app"
+}
