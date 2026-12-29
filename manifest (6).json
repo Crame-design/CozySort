@@ -1,0 +1,13 @@
+{
+  "background_color": "#ffffff",
+  "dir": "ltr",
+  "display": "standalone",
+  "name": "CozySort",
+  "orientation": "any",
+  "scope": "/",
+  "short_name": "CozySort",
+  "start_url": "/",
+  "theme_color": "#ffffff",
+  "id": "com.cozysort.app",
+  "description": "A cozy app great for sorting all your notes"
+}
